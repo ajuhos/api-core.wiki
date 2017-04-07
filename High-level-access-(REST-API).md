@@ -1,5 +1,3 @@
-# High level access (REST API) #
-
 API Core does not provide HTTP REST APIs, but it provides high level access to the query builder, which makes it easy to integrate it with any web framework or use it with the NodeJS http module.
 
 ## HTTP Providers ##
