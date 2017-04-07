@@ -10,6 +10,8 @@ edge.getEntry(new ApiEdgeQueryContext("42"))
     .catch(err => console.error(`HTTP ${err.status}: ${err.message}`))
 ```
 
+As this is the low level internal interface, the public schema mapping won't be applied to results. So, you will receive raw database responses.
+
 ## Actions ##
 
 The low level interface provides the following actions. Each action has to be called with a context, which specifies the query parameters and returns a promise.
