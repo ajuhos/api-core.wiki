@@ -1,10 +1,13 @@
 API Core provides low level internal access for every edge you define. This interface is independent from the model providers, so for example the interface would be the same for a MongoDB based edge and a MySQL based edge.
 
-## Loading an edge ##
+## Using an edge ##
 An edge can be loaded by simply requiring it:
 
 ```javascript
 const edge = require('./edges/myEdge')
+edge.getEntry(new ApiEdgeQueryContext("42"))
+    .then(resp => console.log(resp.data))
+    .catch(err => console.error(`HTTP ${err.status}: ${err.message}`))
 ```
 
 ## Actions ##
