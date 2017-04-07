@@ -25,6 +25,27 @@ provider.provide(ExpressApiRouter).apply(app)
 app.listen(80)
 ```
 
+To build your models and edges, you should use a Model Provider (eg. `api-model-mongoose`):
+```javascript
+const { MongooseModelFactory } = require("api-model-mongoose")
+
+module.exports = MongooseModelFactory.createModel("entry", "entries",
+    {
+        name: {
+            type: String,
+            required: true,
+            unique: true
+        },
+        value: String
+    },
+    {
+        id: "=_id",
+        name: "=",
+        value: "="
+    }
+)
+```
+
 ## Consuming APIs ##
 
 The API's created with API Core can be consumed using two different methods:
