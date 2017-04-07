@@ -1,6 +1,29 @@
-## Creating APIs ##
+## Composing APIs ##
 
-To create APIs you should use the `api-provider` package.
+You can compose your API from three parts:
+ * Edges (with Model Providers)
+ * Relations
+ * Actions
+
+Then you can make your API available for consumption using the Access Providers.
+
+To compose and provide your API, you should use the `api-provider` package:
+```javascript
+const { ApiProvider } = require('api-provider')
+const provider = new ApiProvider(),
+      api = provider.version('1.0')
+
+api.edgeDir(`${__dirname}/v1.0/edges`)
+   .relationDir(`${__dirname}/v1.0/relations`)
+   .actionDir(`${__dirname}/v1.0/actions`))
+
+const { ExpressApiRouter } = require('api-provider-express')
+const express = require('express'), 
+      app = express()
+
+provider.provide(ExpressApiRouter).apply(app)
+app.listen(80)
+```
 
 ## Consuming APIs ##
 
