@@ -1,6 +1,6 @@
 API Core does not provide HTTP REST interface, but it provides high level access to the Query Builder, which makes it easy to integrate it with any web framework or use it with the NodeJS http module.
 
-## HTTP Providers ##
+# HTTP Providers #
 
 Currently the following HTTP providers are available for API Core:
  * Express: [api-provider-express](https://github.com/ajuhos/api-provider-express)
@@ -10,9 +10,7 @@ Currently the following HTTP providers are available for API Core:
 
 These first-party providers share the same request scheme, which is similar to the scheme used by most APIs.
 
-## REST Scheme ##
-
-### List entries ###
+## List entries ##
 Using the GET verb and the plural form of the edge name, you can list all entries of the edge:
 
 ```
@@ -27,14 +25,14 @@ GET /entries
 ]
 ```
 
-**Specifying response fields**
+### Specifying response fields ###
 
 You can specify which fields to include in the response using the `fields` parameter:
 ```
 GET /entries?fields=name,value
 ```
 
-**Population**
+### Population ###
 
 You can populate a related entry using the `embed` parameter:
 ```
@@ -42,14 +40,14 @@ GET /entries?embed=owner
 ```
 This entry will be added as an object to the response.
 
-**Sorting**
+### Sorting ###
 
 You can sort the resulting array using the `sort` parameter:
 ```
 GET /entries?sort=-name
 ```
 
-**Pagination**
+### Pagination ###
 
 To paginate you have to specify the page size by setting the `limit` property to the desired maximum count of entries on a page.
 
@@ -63,7 +61,7 @@ Or you can request a specific page by providing the page id (so this example wil
 GET /entries?limit=10&page=2
 ```
 
-**Advanced queries**
+### Advanced queries ###
 
 You can filter the results based on specific field values using the standard comparison operators:
 ```
@@ -76,7 +74,7 @@ GET /entries?where[age][lt]=20 //age < 20
 GET /entries?where[age][lte]=20 //age <= 20
 ```
 
-### Get a single entry ###
+## Get a single entry ##
 Using the GET verb and the plural form of the edge name followed by the key value for the requested entry, you can get a single entry of the edge:
 
 ```
@@ -87,14 +85,14 @@ GET /entries/:id
 { "name": "Example 1" }
 ```
 
-**Specifying response fields**
+### Specifying response fields ###
 
 You can specify which fields to include in the response using the `fields` parameter:
 ```
 GET /entries/:id?fields=name,value
 ```
 
-**Population**
+### Population ###
 
 You can populate a related entry using the `embed` parameter:
 ```
