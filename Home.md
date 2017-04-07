@@ -46,6 +46,14 @@ module.exports = MongooseModelFactory.createModel("entry", "entries",
 )
 ```
 
+Creating relations is also easy:
+```javascript
+const { ApiEdgeRelationDescription, ApiEdgeRelationType } = require("api-provider")
+module.exports = new ApiEdgeRelationDescription(ApiEdgeRelationType.OneToMany, "user", "entry")
+```
+
+And actions are also quite cool, we will get there... ;)
+
 ## Consuming APIs ##
 
 The API's created with API Core can be consumed using two different methods:
