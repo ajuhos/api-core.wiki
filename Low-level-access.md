@@ -23,7 +23,42 @@ The low level interface provides the following actions. Each action has to be ca
 
 ### Action Context ###
 
+The context of an action specifies the filters and other parameters which affect the results of the action. 
 
+Mostly you can use the shorthands for configuring the context:
+
+| Name                  | Description                                                                         |
+|-----------------------|-------------------------------------------------------------------------------------|
+| field(name)           | Adds the specified field to the list of fields present in the response. (By default every field will be present.) |
+| paginate(skip, limit) | Skips the specified amount of entries and limits the count of returned entries.     |
+| sort(field, ascending)| Adds the specified field with the specified direction to the sorting configuration. |
+| populate(name) | Adds the specified field to the list of fields embedded (as an entry) in the response.     |
+| filter(field, type, value) | Adds a condition based on the comparison of the specified field with the reference value. |
+
+You can specify the ID using the constructor of the context, or via the `id` property.
+
+Example:
+```javascript
+const ctx = new ApiEdgeQueryContext("42")
+ctx.field("name")
+   .field("owner")
+   .paginate(10,30)
+   .sort("name", true)
+   .populate("owner")
+   .filter("age", ApiEdgeQueryFilterType.LowerThan, 30)
+```
+
+If you need full control, you can specify the following parameters via context:
+
+| Name             | Type      | Description                                                                     |
+|------------------|-----------|---------------------------------------------------------------------------------|
+| id               | string    | The ID (or key) of the entry to work with, for get, create, update, patch and delete actions. |
+| fields           | string[]  | List of the fields to include in the response, if left empty, all fields will be returned by default. |
+| populatedFields  | string[]  | List of the fields to populate (embed as an object) in the response.            |
+| pagination.skip  | number    | Count of entries to skip before the first returned entry. For paginating lists. |
+| pagination.limit | number    | The desired maximum count of entries to return.                                  |
+| sortBy           | Sorting[] | Sorts the entries returned by listing. For example: [ [ "name", 1 ] ].          |
+| filters          | Filter[]  | The list of filters (where clause) for listing.                                 |
 
 ### Action Response ###
 
