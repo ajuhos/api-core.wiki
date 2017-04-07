@@ -72,9 +72,7 @@ Every action provides it's response via a Promise. The response object consists 
 | metadata         | Meta information related pagination, rate limiting, etc.                          |
 | data             | The returned entry or list of entries.                                            |
 
-**Pagination Metadata**
-
-The total count of entries is returned in the metadata as `pagination.total`.
+**Pagination Metadata**: The total count of entries is returned in the metadata as `pagination.total`.
 
 ### Action Error ###
 
