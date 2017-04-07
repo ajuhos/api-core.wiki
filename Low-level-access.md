@@ -62,4 +62,13 @@ If you need full control, you can specify the following parameters via context:
 
 ### Action Response ###
 
+Every action provides it's response via a Promise. The response object consists of the following properties:
 
+| Name             | Description                                                                       |
+|------------------|-----------------------------------------------------------------------------------|
+| metadata         | Meta information related sorting, rate limiting, etc.                             |
+| data             | The returned entry or list of entries.                                            |
+
+### Action Error ###
+
+When an action fails, the errors mostly are ApiEdgeErrors. These consist of a `status` and a `message` and represent an HTTP status. 
