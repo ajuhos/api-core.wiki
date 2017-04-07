@@ -66,12 +66,12 @@ GET /entries?limit=10&page=2
 You can filter the results based on specific field values using the standard comparison operators:
 ```
 GET /entries?name=example //name == "example"
-GET /entries?name=[eq][example] //name == "example"
-GET /entries?name=[ne][example] //name != "example"
-GET /entries?age=[gt][20] //age > 20
-GET /entries?age=[gte][20] //age >= 20
-GET /entries?age=[lt][20] //age < 20
-GET /entries?age=[lte][20] //age <= 20
+GET /entries?where[name][eq]=example //name == "example"
+GET /entries?where[name][ne]=example //name != "example"
+GET /entries?where[age][gt]=20 //age > 20
+GET /entries?where[age][gte]=20 //age >= 20
+GET /entries?where[age][lt]=20 //age < 20
+GET /entries?where[age][lte]=20 //age <= 20
 ```
 
 ### Get a single entry ###
