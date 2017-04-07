@@ -1,7 +1,5 @@
 API Core does not provide HTTP REST interface, but it provides high level access to the Query Builder, which makes it easy to integrate it with any web framework or use it with the NodeJS http module.
 
-# HTTP Providers #
-
 Currently the following HTTP providers are available for API Core:
  * Express: [api-provider-express](https://github.com/ajuhos/api-provider-express)
  * Koa: api-provider-koa (coming soon)
@@ -17,10 +15,10 @@ Using the GET verb and the plural form of the edge name, you can list all entrie
 GET /entries
 ```
 
-```
+```json
 [
-  { "name": "Example 1" },
-  { "name": "Example 2" },
+  { "id": 1, "name": "Example 1" },
+  { "id": 2, "name": "Example 2" },
   ...
 ]
 ```
@@ -78,24 +76,91 @@ GET /entries?where[age][lte]=20 //age <= 20
 Using the GET verb and the plural form of the edge name followed by the key value for the requested entry, you can get a single entry of the edge:
 
 ```
-GET /entries/:id
+GET /entries/1
 ```
 
-```
-{ "name": "Example 1" }
+```json
+{ "id": 1, "name": "Example 1" }
 ```
 
 ### Specifying response fields ###
 
 You can specify which fields to include in the response using the `fields` parameter:
 ```
-GET /entries/:id?fields=name,value
+GET /entries/1?fields=name,value
 ```
 
 ### Population ###
 
 You can populate a related entry using the `embed` parameter:
 ```
-GET /entries/:id?embed=owner
+GET /entries/1?embed=owner
 ```
 This entry will be added as an object to the response.
+
+## Create a new entry ##
+Using the POST verb and the plural form of the edge name, you can create a single entry of the edge. You have to send the new document in JSON format.
+
+```
+POST /entries
+{ "name": "Example 3" }
+```
+
+The response will be the created entry:
+
+```json
+{ "id": 3, "name": "Example 3" }
+```
+
+## Replace an entry ##
+Using the PUT verb and the plural form of the edge name, you can replace an existing entry. You can append the relevant key to the path or send it inside the body. When using PUT, you **must** send every field of the entry, even unchanged fields.
+
+```
+PUT /entries/1
+{ "name": "Example 1" }
+```
+```
+PUT /entries
+{ "id": 1, "name": "Example 1" }
+```
+
+The response will be the new version of the entry:
+
+```json
+{ "id": 1, "name": "Example 1" }
+```
+
+## Edit (patch) an entry ##
+Using the PATCH verb and the plural form of the edge name, you can edit an existing entry. You can append the relevant key to the path or send it inside the body. When using PATCH, you don't have to send all fields of the entry, only those you want to be updated.
+
+```
+PATCH /entries/1
+{ "name": "Example 1" }
+```
+```
+PATCH /entries
+{ "id": 1, "name": "Example 1" }
+```
+
+The response will be the new version of the entry:
+
+```json
+{ "id": 1, "name": "Example 1" }
+```
+
+## Delete an entry ##
+Using the DELETE verb and the plural form of the edge name, you can delete an existing entry. You can append the relevant key to the path or send it inside the body.
+
+```
+DELETE /entries/1
+```
+```
+DELETE /entries
+{ "id": 1, "name": "Example 1" }
+```
+
+The response will be the deleted entry:
+
+```json
+{ "id": 1, "name": "Example 1" }
+```
