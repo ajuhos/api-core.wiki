@@ -49,7 +49,10 @@ module.exports = MongooseModelFactory.createModel("entry", "entries",
 Creating relations is also easy:
 ```javascript
 const { ApiEdgeRelationDescription, ApiEdgeRelationType } = require("api-provider")
-module.exports = new ApiEdgeRelationDescription(ApiEdgeRelationType.OneToMany, "user", "entry")
+module.exports = new ApiEdgeRelationDescription(
+    ApiEdgeRelationType.OneToMany, 
+    "user", "entry"
+)
 ```
 
 And actions are also quite cool, we will get there... ;)
