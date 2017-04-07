@@ -5,7 +5,7 @@ You can compose your API from three parts:
  * Relations
  * Actions
 
-Then you can make your API available for consumption using the Access Providers.
+Then you can make your API available for consumption using Access Providers.
 
 To compose and provide your API, you should use the `api-provider` package:
 ```javascript
