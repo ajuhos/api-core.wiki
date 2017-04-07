@@ -60,7 +60,7 @@ If you need full control, you can specify the following parameters via context:
 | populatedFields  | string[]  | List of the fields to populate (embed as an object) in the response.            |
 | pagination.skip  | number    | Count of entries to skip before the first returned entry. For paginating lists. |
 | pagination.limit | number    | The desired maximum count of entries to return.                                  |
-| sortBy           | Sorting[] | Sorts the entries returned by listing. For example: [ [ "name", 1 ] ].          |
+| sortBy           | Sorting[] | Sorts the entries returned by listing. For example: `[ [ "name", 1 ] ]`.          |
 | filters          | Filter[]  | The list of filters (where clause) for listing.                                 |
 
 ### Action Response ###
