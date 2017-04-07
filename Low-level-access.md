@@ -10,10 +10,10 @@ const edge = require('./edges/myEdge')
 ### Actions ###
 
 |Name|Description|
---------------------
-||
-||
-||
-||
-||
-||
+|----|-----------|
+|getEntry(ctx)||
+|listEntries(ctx)||
+|createEntry(ctx)||
+|updateEntry(ctx)||
+|patchEntry(ctx)||
+|deleteEntry(ctx)||
