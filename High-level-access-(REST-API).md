@@ -8,7 +8,9 @@ Currently the following HTTP providers are available for API Core:
  * Restify: api-provder-restify (coming soon)
  * Ellipse: [api-provider-ellipse](https://github.com/ajuhos/api-provider-ellipse)
 
-These first party providers share the same request scheme, which is similar to the scheme used by most APIs.
+These first-party providers share the same request scheme, which is similar to the scheme used by most APIs.
+
+## REST Scheme ##
 
 ### List entries ###
 Using the GET verb and the plural form of the edge name, you can list all entries of the edge:
