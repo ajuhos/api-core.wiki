@@ -48,8 +48,30 @@ GET /entries?sort=-name
 ```
 
 **Pagination**
+
+To paginate you have to specify the page size by setting the `limit` property to the desired maximum count of entries on a page.
+
+You can request a specific page by providing how many entries to skip (so this example will return entries 3...13):
 ```
 GET /entries?limit=10&skip=2
+```
+
+Or you can request a specific page by providing the page id (so this example will return entries 11...21):
+```
+GET /entries?limit=10&page=2
+```
+
+**Advanced queries**
+
+You can filter the results based on specific field values using the standard comparison operators:
+```
+GET /entries?name=example //name == "example"
+GET /entries?name=[eq][example] //name == "example"
+GET /entries?name=[ne][example] //name != "example"
+GET /entries?age=[gt][20] //age > 20
+GET /entries?age=[gte][20] //age >= 20
+GET /entries?age=[lt][20] //age < 20
+GET /entries?age=[lte][20] //age <= 20
 ```
 
 ### Get a single entry ###
