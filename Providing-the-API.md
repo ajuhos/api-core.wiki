@@ -39,7 +39,7 @@ provider.provide(ExpressApiRouter)
 app.listen(80, () => console.log('Listening on port 80...'))
 ```
 
-### 2. Starting your API ###
+### 3. Starting your API ###
 
 Now you are ready to start your API (if you've created the `package.json` file):
 ```bash
