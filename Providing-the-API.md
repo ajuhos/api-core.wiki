@@ -26,7 +26,8 @@ api.edgeDir(`${__dirname}/v1.0/edges`)
 
 You have to add the third and fourth steps:
 ```javascript
-//3. Setting up Express and Mongoose
+//3. Setting up Mongoose and Express
+const mongoose = require("mongoose")
 mongoose.Promise = global.Promise
 mongoose.connect('mongodb://localhost/test')
 
