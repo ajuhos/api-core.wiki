@@ -12,12 +12,16 @@ You can create custom actions on the API level, or for an API Edge.
 
 You can inject your action inside the operation pipeline by providing trigger parameters.
 
+#### ApiEdgeActionTriggerKind ####
+
 First, you have to specify whether to run the action before or after the triggered event using the `ApiEdgeActionTriggerKind` enum:
 
 | Enum value                           | Description                     |
 |--------------------------------------|---------------------------------|
 | ApiEdgeActionTriggerKind.BeforeEvent | Run before the triggered event. |
 | ApiEdgeActionTriggerKind.AfterEvent  | Run after the  triggered event. |
+
+#### ApiEdgeActionTrigger ####
 
 Second, you have to specify the triggered event using the `ApiEdgeActionTrigger` enum:
 
@@ -29,6 +33,8 @@ Second, you have to specify the triggered event using the `ApiEdgeActionTrigger`
 | ApiEdgeActionTrigger.Method      | Custom method(s) identified by the `triggerNames` parameter.              |
 | ApiEdgeActionTrigger.Relation    | Relation(s) identified by the `triggerNames` parameter.                   |
 | ApiEdgeActionTrigger.Any         | Any of the previous options, maybe identified by the `triggerNames` parameter. |
+
+#### ApiEdgeQueryType ####
 
 Third, you have to specify which query types to trigger using the `ApiEdgeQueryType` enum:
 
