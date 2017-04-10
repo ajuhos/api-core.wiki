@@ -7,6 +7,7 @@ First you have to install the module:
 
 Second you have to extend your code with a new provider:
 ```javascript
+const { ApiSwaggerProvider } = require("api-core-mapper")
 const swagger = provider.provide(ApiSwaggerProvider).map()[0]
 swagger.info.title = "Test API" //You can set the info object yourself...
 ```
