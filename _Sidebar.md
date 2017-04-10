@@ -8,7 +8,7 @@
 **API Composition**  
 • [Edges](https://github.com/ajuhos/api-core/wiki/API-Edges)    
 • [Relations](https://github.com/ajuhos/api-core/wiki/API-Relations)    
-• [Actions, Operations](https://github.com/ajuhos/api-core/wiki/API-Actions) 
+• [Actions, operations](https://github.com/ajuhos/api-core/wiki/API-Actions) 
 
 **Providers**  
 • [Model providers](https://github.com/ajuhos/api-core/wiki/Model-providers)    
