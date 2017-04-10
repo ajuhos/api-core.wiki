@@ -23,3 +23,40 @@ This time you will use the Mongoose Model Provider, which allows you to create A
 
 ### 2. Creating your edge ###
 
+To create you first edge, you must create a new file in the `edges` directory:
+```javascript
+const { MongooseModelFactory } = require("api-model-mongoose")
+
+module.exports = MongooseModelFactory.createModel("entry", "entries",
+    {
+        name: {
+            type: String,
+            required: true,
+            unique: true
+        },
+        value: String
+    },
+    {
+        id: "=_id",
+        name: "=",
+        value: "="
+    }
+)
+```
+
+The factory method has four parameters:
+1. The singular name of the model
+2. The plural name of the model
+3. The Mongoose Schema definition for the MongoDB collection
+4. The API Edge Schema definition
+
+### 3. API Edge Schema ###
+
+Regardless which provider you use, you always have to create an API Edge Schema. This specifies which model fields will be available via your API:
+ * Providing `"="` for a field means it's public
+ * Adding text after the `=` sign, connects the internal name of the field to the public name (eg. the internal `_id` becomes `id` in the public model)
+ * Excluding a model field makes it private
+
+You can also provide advanced transformations in the schema, but this topic is not covered in the Getting started section.
+
+Now, you have an API edge, so we can [continue with relations](https://github.com/ajuhos/api-core/wiki/Creating-relations).
