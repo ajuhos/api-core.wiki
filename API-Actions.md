@@ -29,3 +29,19 @@ Second, you have to specify the triggered event using the `ApiEdgeActionTrigger`
 | ApiEdgeActionTrigger.Method      | Custom method(s) identified by the `triggerNames` parameter.              |
 | ApiEdgeActionTrigger.Relation    | Relation(s) identified by the `triggerNames` parameter.                   |
 | ApiEdgeActionTrigger.Any         | Any of the previous options, maybe identified by the `triggerNames` parameter. |
+
+Third, you have to specify which query types to trigger using the `ApiEdgeQueryType` enum:
+
+| Enum value                    | Description                                                 |
+|-------------------------------|-------------------------------------------------------------|
+| ApiEdgeQueryType.List         | A read query which results in a list of entries.            |
+| ApiEdgeQueryType.Get          | A read query which results in a single entry.               |
+| ApiEdgeQueryType.Create       | A create query.                                             |
+| ApiEdgeQueryType.Update       | An update or edit query.                                    |
+| ApiEdgeQueryType.Patch        | A replace query.                                            |
+| ApiEdgeQueryType.Delete       | A delete query.                                             |
+| ApiEdgeQueryType.Exists       | A read query for checking whether a specified entry exists. |
+| ApiEdgeQueryType.Change       | An Update or Replace query.                                 |
+| ApiEdgeQueryType.Read         | A Get or List query.                                        |
+| ApiEdgeQueryType.ReadOrChange | A Get, List, Update or Patch query.                         |
+
