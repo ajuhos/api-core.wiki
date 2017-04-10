@@ -7,7 +7,7 @@ You can access an API:
 
 For now will stick to access providers. Similar to model providers, these hide the implementation details and provide you a simple way to connect with an existing framework. While we support multiple web frameworks, for now we will use `express` and the `api-provider-express` module:
 ```bash
-npm install --save express api-provider-express body-parser
+ $ npm install --save express api-provider-express body-parser
 ```
 
 ### 2. Providing your API ###
