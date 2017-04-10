@@ -1,6 +1,6 @@
 ## Welcome to API Core! ##
 
-This library will help you creating model-based multi-level APIs. These APIs are providing endpoints based on the data models you create, so endpoints are (mostly) created automatically, while the data model (entities and relations) will be created by you. Once you connect your models with relations, your API will become multi-level, so you will be able to query related models using the automatically generated endpoints. But to create your first API, you must build the project structure first.
+This library will help you create model-based multi-level APIs. These APIs are providing endpoints based on the data models you create, so endpoints are (mostly) created automatically, while the data model (entities and relations) will be created by you. Once you connect your models with relations, your API will become multi-level, so you will be able to query related models using the automatically generated endpoints. But to create your first API, you must build the project structure first.
 
 ### 1. Installing api-provider ###
 
