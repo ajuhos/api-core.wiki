@@ -38,3 +38,12 @@ provider.provide(ExpressApiRouter)
 
 app.listen(80, () => console.log('Listening on port 80...'))
 ```
+
+### 2. Starting your API ###
+
+Now you are ready to start your API (if you've created the `package.json` file):
+```bash
+npm start
+```
+
+Congratulations, you are all set. Let's [consume the API](https://github.com/ajuhos/api-core/wiki/Consuming-the-API)!
