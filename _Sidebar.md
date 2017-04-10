@@ -6,9 +6,9 @@
 • [5. Consuming the API](https://github.com/ajuhos/api-core/wiki/Consuming-the-API)    
 
 **API Composition**  
-• [Edges](https://github.com/ajuhos/api-core/wiki/Creating-edges)    
-• [Relations](https://github.com/ajuhos/api-core/wiki/Creating-relations)    
-• [Actions](https://github.com/ajuhos/api-core/wiki/Creating-actions) 
+• [Edges](https://github.com/ajuhos/api-core/wiki/API-Edges)    
+• [Relations](https://github.com/ajuhos/api-core/wiki/API-Relations)    
+• [Actions](https://github.com/ajuhos/api-core/wiki/API-Actions) 
 
 **Providers**  
 • [Model providers](https://github.com/ajuhos/api-core/wiki/Model-providers)    
