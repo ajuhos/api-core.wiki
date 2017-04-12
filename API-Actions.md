@@ -8,7 +8,7 @@ You can create custom actions on the API level, or for an API Edge.
 
 You can add API level actions by providing the actions directory for you API:
 ```javascript
-api.actionDir(`{__dirname}/actions`))
+api.actionDir(`{__dirname}/actions`)
 ```
 Every action in the specified directory will be automatically added to your API.
 
