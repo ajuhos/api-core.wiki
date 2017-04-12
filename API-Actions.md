@@ -4,11 +4,41 @@ When you need to customise an operation or create your own, the best way is to c
 
 You can create custom actions on the API level, or for an API Edge.
 
-### API Actions ###
+## API Actions ##
 
-### Edge Actions ###
+You can add API level actions by providing the actions directory for you API:
+```javascript
+api.actionDir(`{__dirname}/actions`))
+```
+Every action in the specified directory will be automatically added to your API.
 
-### Creating actions ### 
+To create an action, just add a module to the `actions` directory similar to the following:
+```javascript
+const { ApiAction, ApiActionTriggerKind } = require('api-core')
+module.exports = new ApiAction(
+    'example-action',
+    scope => Promise.resolve(scope)),
+    ApiActionTriggerKind.OnInput
+)
+```
+
+## Edge Actions ##
+
+You can extend your edges with custom actions using the `action` method:
+
+```javascript
+const { ApiActionTriggerKind } = require('api-core')
+const edge = require('./edges/myEdge')
+edge.action(
+    'example-action',
+    scope => Promise.resolve(scope)),
+    ApiActionTriggerKind.OnInput
+)
+```
+
+## Creating actions ##
+
+### 1. Placing the action in the pipeline ### 
 
 You can inject your action inside the operation pipeline by providing trigger parameters.
 
@@ -50,4 +80,7 @@ Third, you have to specify which query types to trigger using the `ApiEdgeQueryT
 | ApiEdgeQueryType.Change       | An Update or Replace query.                                 |
 | ApiEdgeQueryType.Read         | A Get or List query.                                        |
 | ApiEdgeQueryType.ReadOrChange | A Get, List, Update or Patch query.                         |
+
+### 2. The execution scope ###
+
 
