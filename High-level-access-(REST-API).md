@@ -65,6 +65,7 @@ You can filter the results based on specific field values using the standard com
 GET /entries?name=example //name == "example"
 GET /entries?where[name][eq]=example //name == "example"
 GET /entries?where[name][ne]=example //name != "example"
+GET /entries?where[name][like]=exam //new RegExp("exam").test(name)
 GET /entries?where[age][gt]=20 //age > 20
 GET /entries?where[age][gte]=20 //age >= 20
 GET /entries?where[age][lt]=20 //age < 20
