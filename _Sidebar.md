@@ -9,6 +9,7 @@
 • [Edges](https://github.com/ajuhos/api-core/wiki/API-Edges)    
 • [Relations](https://github.com/ajuhos/api-core/wiki/API-Relations)    
 • [Actions, operations](https://github.com/ajuhos/api-core/wiki/API-Actions) 
+• [Custom methods](https://github.com/ajuhos/api-core/wiki/API-Methods) 
 
 **Providers**  
 • [Model providers](https://github.com/ajuhos/api-core/wiki/Model-providers)    
