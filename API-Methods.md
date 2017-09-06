@@ -1,0 +1,1 @@
+Every edge supports the predefined methods, but you can also add your own methods.
