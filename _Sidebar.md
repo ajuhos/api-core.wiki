@@ -17,6 +17,6 @@
 • [API provider](https://github.com/ajuhos/api-core/wiki/API-provider)  
 
 **API Consumption**   
-• [Low level access](https://github.com/ajuhos/api-core/wiki/Low-level-access)   
+• [Low-level access](https://github.com/ajuhos/api-core/wiki/Low-level-access)   
 • [High level access](https://github.com/ajuhos/api-core/wiki/High-level-access-(REST-API))   
 • [Swagger support](https://github.com/ajuhos/api-core/wiki/Swagger-support)
