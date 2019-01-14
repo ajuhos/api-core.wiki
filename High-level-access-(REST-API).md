@@ -164,3 +164,17 @@ The response will be the deleted entry:
 ```json
 { "id": 1, "name": "Example 1" }
 ```
+
+## Access related entries ##
+You can access relations using any verb and execute queries on related fields. For example, you can list the entries of a specific user (whose id is `xyz`) using the GET verb:
+
+```
+GET /users/xyz/entries
+```
+
+```json
+[
+  { "id": 1, "name": "Example 1" },
+  { "id": 2, "name": "Example 2" }
+]
+```
