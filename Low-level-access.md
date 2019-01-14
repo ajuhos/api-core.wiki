@@ -1,4 +1,4 @@
-API Core provides low level internal access for every edge you define. This interface is independent from the model providers, so for example the interface would be the same for a MongoDB based edge and a MySQL based edge.
+API Core provides low-level internal access for every edge you define. This interface is independent of the model providers, so, for example, the interface would be the same for a MongoDB based edge and a MySQL based edge.
 
 ## Using an edge ##
 An edge can be loaded by simply requiring it:
@@ -10,11 +10,11 @@ edge.getEntry(new ApiEdgeQueryContext("42"))
     .catch(err => console.error(`HTTP ${err.status}: ${err.message}`))
 ```
 
-As this is the low level internal interface, the public schema mapping won't be applied to results. So, you will receive **raw database responses**.
+As this is the low-level internal interface, the public schema mapping won't be applied to results. So, you will receive **raw database responses**.
 
 ## Actions ##
 
-The low level interface provides the following actions. Each action has to be called with a context, which specifies the query parameters and returns a promise.
+The low-level interface provides the following actions. Each action has to be called with a context, which specifies the query parameters and returns a promise.
 
 | Name             | Description                                                                       |
 |------------------|-----------------------------------------------------------------------------------|
