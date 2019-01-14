@@ -66,4 +66,12 @@ owner: {
 }
 ```
 
+### 3. Relation specific operations ###
+
+Once you have a relation, your edges automatically provide the following related operation:
+
+* **Read related entry or entries**: Returns the value on the other side of the relation for a specific entry.
+* **Embed related entry or entries**: Populates the value on the other side of the relation for a specific entry or a list of entries.
+* **Create/update/delete related entry**
+
 That's it, now you have an API with two edges and one relation. Now you should [provide it for consumption](https://github.com/ajuhos/api-core/wiki/Providing-the-API). 
