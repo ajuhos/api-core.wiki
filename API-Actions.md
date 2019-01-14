@@ -83,4 +83,4 @@ Third, you have to specify which query types to trigger using the `ApiEdgeQueryT
 
 ### 2. The execution scope ###
 
-
+is quite complicated. :/
