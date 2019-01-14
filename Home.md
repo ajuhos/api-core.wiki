@@ -37,16 +37,11 @@ module.exports = MongooseModelFactory.createModel("entry", "entries",
             unique: true
         },
         value: String
-    },
-    {
-        id: "=_id",
-        name: "=",
-        value: "="
     }
 )
 ```
 
-Creating relations is also easy:
+Creating relations is mostly done automatically by the model provider, but creating one manually is also easy:
 ```javascript
 const { ApiEdgeRelationDescription, ApiEdgeRelationType } = require("api-provider")
 module.exports = new ApiEdgeRelationDescription(
@@ -60,5 +55,5 @@ And actions are also quite cool, we will get there... ;)
 ## Consuming APIs ##
 
 The API's created with API Core can be consumed using two different methods:
- * [Low level access](https://github.com/ajuhos/api-core/wiki/Low-level-access): For internal use (eg. Data Access Layer).
+ * [Low-level access](https://github.com/ajuhos/api-core/wiki/Low-level-access): For internal use (eg. Data Access Layer).
  * [High level access](https://github.com/ajuhos/api-core/wiki/High-level-access-(REST-API)): For external use (eg. REST API).
