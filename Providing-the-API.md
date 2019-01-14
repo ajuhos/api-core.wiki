@@ -21,7 +21,6 @@ const provider = new ApiProvider(),
 
 //2. Composing the API
 api.edgeDir(`${__dirname}/v1.0/edges`)
-   .relationDir(`${__dirname}/v1.0/relations`)
 ```
 
 You have to add the third and fourth steps:
@@ -49,5 +48,7 @@ Now you are ready to start your API (if you've created the `package.json` file):
 ```bash
  $ npm start
 ```
+
+_For this demo to work, you will need a local installation of MongoDB and sudo / administrator access during execution._
 
 Congratulations, you are all set. Let's [consume the API](https://github.com/ajuhos/api-core/wiki/Consuming-the-API)!
