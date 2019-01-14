@@ -1,3 +1,5 @@
+In this example, you will create the entries-user relation from the quick start guide.
+
 You have to create your relation file in the `relations` directory:
 ```javascript
 const { ApiEdgeRelationDescription, ApiEdgeRelationType } = require("api-provider");
@@ -22,11 +24,11 @@ After creating your relation, you might have to specify four properties:
 * **relationId**: Which field should we look for on the source model when querying from the source side?
 * **relatedId**: Which field should we look for on the source model when querying from the destination side?
 
-In this case we will call the relation `owner`, as we want to access the owner of an entry:
+In this case, we will call the relation `owner`, as we want to access the owner of an entry:
 ```javascript
 module.exports.relationName = "owner"; //The default would be 'user'.
 ```
-On the other side the name will be `entries` by default, which is cool.
+On the other side, the name will be `entries` by default, which is cool.
 
 And we have to look for the `owner` field to connect with the user entry:
 ```javascript
