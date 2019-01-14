@@ -7,7 +7,7 @@
 
 **API Composition**  
 • [Edges](https://github.com/ajuhos/api-core/wiki/API-Edges)    
-• [Relations](https://github.com/ajuhos/api-core/wiki/API-Relations)    
+• [Relations](https://github.com/ajuhos/api-core/wiki/Creating-relations-manually-(for-advanced-users-only))    
 • [Actions, operations](https://github.com/ajuhos/api-core/wiki/API-Actions)      
 • [Custom methods](https://github.com/ajuhos/api-core/wiki/API-Methods)     
 
