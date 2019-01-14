@@ -1,5 +1,11 @@
 In this example, you will create the entries-user relation from the quick start guide.
 
+You have to inform the API provider about your relations folder:
+
+```javascript
+api.relationDir(`${__dirname}/v1.0/relations`)
+```
+
 You have to create your relation file in the `relations` directory:
 ```javascript
 const { ApiEdgeRelationDescription, ApiEdgeRelationType } = require("api-provider");
