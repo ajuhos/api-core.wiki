@@ -66,7 +66,7 @@ owner: {
 }
 ```
 
-### 3. Relation specific operations ###
+### 4. Relation specific operations ###
 
 Once you have a relation, your edges automatically provide the following related operation:
 
