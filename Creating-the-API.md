@@ -26,16 +26,14 @@ const provider = new ApiProvider(),
 
 Congratulations, you have created your first API! :)
 
-The next step is to add your edges and relations. You should create a directory for each:
+The next step is to add your edges. You should create a directory for these:
 ```bash
  $ mkdir edges
- $ mkdir relations
 ```
 
-And inform API Provider about these:
+And inform API Provider about it:
 ```javascript
 api.edgeDir(`${__dirname}/v1.0/edges`)
-   .relationDir(`${__dirname}/v1.0/relations`)
 ```
 
 Now you are ready to [create your first edge](https://github.com/ajuhos/api-core/wiki/Creating-edges).
