@@ -16,11 +16,6 @@ The relation description has four parameters:
 3. The singular name of the destination model 
 4. Whether the relation is two way (Should we add new operations on both sides?).
 
-
-
-
-
-
 After creating your relation, you might have to specify four properties:
 * **relationName**: How we should call this relation in a query on the source side?
 * **relatedName**: How we should call this relation in a query on the destination side?
